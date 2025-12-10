@@ -1,0 +1,1 @@
+![Captura desde 2025-12-10 11-40-01.png](Captura%20desde%202025-12-10%2011-40-01.png)
